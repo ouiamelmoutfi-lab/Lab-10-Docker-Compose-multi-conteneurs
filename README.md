@@ -28,3 +28,9 @@ docker compose down
 ![Validation Docker Compose](captures/01-validation-compose.png)
 
 > **Remarque :** Docker Desktop n'était pas démarré sur ce poste lors de la génération. Les étapes runtime (`docker compose up`, test de persistance PostgreSQL, scaling) nécessitent Docker Desktop actif.
+
+## Captures GitHub réelles
+
+**Page principale du dépôt GitHub.**
+
+![Dépôt GitHub](captures/02-github-repo.png)
